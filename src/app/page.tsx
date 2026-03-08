@@ -46,7 +46,7 @@ export default function LandingPage() {
           description="Safe, professional tree removal, trimming, and emergency services across Jacksonville, Florida"
           buttons={[
             { text: "CALL NOW (904) 352-0815", href: "tel:9043520815" },
-            { text: "GET FREE QUOTE", href: "#quote-form" }
+            { text: "SCHEDULE FREE ESTIMATE TODAY", href: "#quote-form" }
           ]}
           slides={[
             {

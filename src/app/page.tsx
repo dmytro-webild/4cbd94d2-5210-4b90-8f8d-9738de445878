@@ -219,7 +219,7 @@ export default function LandingPage() {
           background={{ variant: "rotated-rays-animated-grid" }}
           useInvertedBackground={true}
           inputPlaceholder="your.email@example.com"
-          buttonText="Get Quote"
+          buttonText="Schedule Free Estimate"
           termsText="We respect your privacy. We'll only use your information to provide your free tree service estimate. Unsubscribe anytime."
         />
       </div>
